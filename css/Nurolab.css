@@ -71,6 +71,11 @@
   letter-spacing: -0.5px;
 }
 
+.hero-title em {
+  color: var(--green);
+  font-style: normal;
+}
+
 .gradient-text {
   color: var(--green);
 }
@@ -84,7 +89,7 @@
 }
 
 /* FIX: added flex-wrap so the two hero buttons ("Explore EEG Simulation" +
-   "Open Flutter App") stack cleanly on narrow screens instead of
+   "Open Private Beta Web App") stack cleanly on narrow screens instead of
    overflowing the hero column. */
 .hero-buttons {
   display: flex;
@@ -1436,6 +1441,17 @@
   margin-bottom: 32px;
 }
 
+.beta-disclaimer {
+  max-width: 760px;
+  margin: 18px 0 0;
+  padding: 14px 18px;
+  border-left: 4px solid var(--green);
+  background: rgba(29, 104, 76, 0.08);
+  border-radius: 10px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
 .app-terminal-body {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1450,7 +1466,7 @@
 
 .app-terminal-phone img {
   width: 100%;
-  max-width: 220px;
+  max-width: 280px;
   border-radius: 24px;
   border: 1px solid rgba(0, 0, 0, 0.06);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);

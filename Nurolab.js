@@ -240,8 +240,8 @@
       {
         label: "6. Output",
         caption: {
-          h: "Result shown to the person",
-          p: "The measurements are compared to this person's own resting baseline. Right now, their state is close to normal.",
+          h: "Exploratory result shown locally",
+          p: "Measurements can be compared with a person's own resting baseline, but this preview is illustrative and is not a diagnosis.",
         },
         badge: true,
       },
@@ -361,7 +361,7 @@
 
       ctx.beginPath();
       for (let x = 0; x <= w; x += 2) {
-        let y = mid;
+        let y = 0;
         y += Math.sin(x * 0.02 + t * 1.0) * 22;
         y += Math.sin(x * 0.05 + t * 1.6) * 12 * (1 - noise * 0.2);
         y += Math.sin(x * 0.9 + t * 8) * (hum * 22);
@@ -372,6 +372,8 @@
           const spike2 = Math.exp(-Math.pow(x - w * 0.68, 2) / (2 * Math.pow(w * 0.012, 2)));
           y -= (spike1 + spike2) * (h * 0.55);
         }
+        // Scale the whole signal to leave room for blink peaks without flattening them.
+        y = mid + y * 0.55;
         x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
       }
       ctx.strokeStyle = "rgba(79,209,174,0.9)";
@@ -523,30 +525,6 @@
     bars.gamma.style.width = (18 + random(-3, 3)) + "%";
   }, 700);
 
-  /* ==========================
-     Live Metrics
-  =========================== */
-
-  if (values.length >= 3) {
-    setInterval(() => {
-      values[0].innerHTML = (0.8 + Math.random() * 0.06).toFixed(2);
-      values[1].innerHTML = (0.4 + Math.random() * 0.08).toFixed(2);
-
-      const risk = values[2];
-      const level = Math.random();
-
-      if (level < 0.55) {
-        risk.innerHTML = "Low";
-        risk.style.color = "#2e8b57";
-      } else if (level < 0.85) {
-        risk.innerHTML = "Mild";
-        risk.style.color = "#d97706";
-      } else {
-        risk.innerHTML = "High";
-        risk.style.color = "#d33";
-      }
-    }, 2000);
-  }
 })();
 
 /* ==========================================

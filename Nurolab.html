@@ -52,28 +52,26 @@
         <section class="section hero-section" id="top">
           <div class="nurolab-hero">
             <div class="hero-left" data-reveal>
-              <span class="hero-eyebrow">Research Initiative</span>
+              <span class="hero-eyebrow">A research initiative</span>
 
               <h1 class="hero-title">
-                Helping individuals improve mental peace
+                A closer look at <em>the mind.</em>
               </h1>
 
               <p class="hero-subtitle">
-                Nurolab is an interdisciplinary research initiative focused on
-                developing intelligent systems for understanding cognitive
-                and mental well-being using Electroencephalography (EEG),
-                Artificial Intelligence, Signal Processing, and
-                Human-Centered Technology.
+                A future home for your Nurolab devices and research data,
+                thoughtfully brought together in one place. Explore the
+                prototype and view recordings locally in your browser.
               </p>
 
               <div class="hero-buttons">
                 <a href="#signal-simulation" class="btn">Explore EEG Simulation</a>
-                <a href="https://github.com/Jalte-Diye-Foundation/NuroLab/tree/nurolab-restore/mobile"
+                <a href="https://nurolab.jaltediyefoundation.org/"
        target="_blank"
        rel="noopener noreferrer"
        class="btn-outline">
 
-        Open Flutter App ↗
+        Open Private Beta Web App ↗
 
     </a>
               </div>
@@ -93,14 +91,14 @@
     <div class="card-header">
 
         <span class="card-label">
-            LIVE SESSION
+            EEG SIGNAL PREVIEW
         </span>
 
         <span class="live-indicator">
 
             <span class="live-dot"></span>
 
-            Processing
+            Simulation
 
         </span>
 
@@ -199,27 +197,25 @@
 
         <div class="metric">
 
-            <strong>0.82</strong>
+            <strong>Illustrative</strong>
 
-            <small>Relaxation</small>
-
-        </div>
-
-        <div class="metric">
-
-            <strong>0.43</strong>
-
-            <small>Engagement</small>
+            <small>Signal</small>
 
         </div>
 
         <div class="metric">
 
-            <strong class="warning">
-                Mild
-            </strong>
+            <strong>Local</strong>
 
-            <small>Risk Tier</small>
+            <small>Processing</small>
+
+        </div>
+
+        <div class="metric">
+
+            <strong>Beta</strong>
+
+            <small>Research use</small>
 
         </div>
 
@@ -443,42 +439,56 @@
 
         </section>
 
-        <!-- MOBILE APP -->
+        <!-- PRIVATE BETA WEB APP -->
 <section class="section" id="mobile-app">
   <div class="section-head">
     <div>
-      <span class="hero-eyebrow">Companion App</span>
-      <h2 class="section-title">NuroLab Mobile Application</h2>
+      <span class="hero-eyebrow">Private Beta</span>
+      <h2 class="section-title">Nurolab Web Application</h2>
       <p class="section-desc">
-       A demo preview of the companion app, still early in development -
-  it shows how the headset will pair to stream EEG data, run AI
-  analysis, and let researchers review past sessions from a phone,
-  not a finished product yet.
+        Explore the mobile-friendly beta in your browser. You can load and
+        review recordings locally; accounts and device connections are not
+        available yet.
+      </p>
+      <p class="beta-disclaimer">
+        <strong>Beta prototype:</strong> The signal preview is illustrative,
+        not a live EEG recording. Nurolab is for research exploration and is
+        not a clinically validated diagnostic tool.
       </p>
     </div>
   </div>
 
   <div class="app-terminal" data-reveal>
-    <div class="app-terminal-header">NuroLab Mobile Application</div>
+    <div class="app-terminal-header">Nurolab Private Beta Web App</div>
 
     <div class="app-terminal-body">
       <div class="app-terminal-phone">
-        <img src="assets/mobile-app/dashboard.png" alt="NuroLab app dashboard screenshot" />
+        <img
+          src="assets/mobile-app/nurolab-web-mobile.png"
+          alt="Mobile screenshot of the Nurolab private beta landing page"
+        />
       </div>
 
       <div class="app-terminal-features">
-        <span class="app-terminal-label">Features</span>
+        <span class="app-terminal-label">Mobile walkthrough</span>
         <p class="app-terminal-intro">
-          A single dashboard for the whole session - connect the headset,
-          watch your EEG bands live, and keep every reading on record.
+          See how to load a recording, browse its channels, and explore
+          intervals. The walkthrough uses a synthetic sample, not a real
+          person's EEG.
         </p>
         <ul>
-          <li><span class="feature-check">✓</span> Live EEG Monitoring</li>
-          <li><span class="feature-check">✓</span> Bluetooth Connectivity</li>
-          <li><span class="feature-check">✓</span> AI Analysis</li>
-          <li><span class="feature-check">✓</span> Session History</li>
+          <li><span class="feature-check">✓</span> Local EDF, BDF, and CSV viewer</li>
+          <li><span class="feature-check">✓</span> Recorded playback and channel selection</li>
+          <li><span class="feature-check">✓</span> Optional interval comparison</li>
+          <li><span class="feature-check">✓</span> Synthetic sample for practice</li>
         </ul>
-        <button class="play-demo-btn js-watch-demo">▶ Watch Demo</button>
+        <a
+          href="https://nurolab.jaltediyefoundation.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn"
+        >Open Private Beta Web App ↗</a>
+        <button type="button" class="play-demo-btn js-watch-demo">▶ Watch Mobile Tutorial</button>
       </div>
     </div>
   </div>
@@ -630,7 +640,7 @@
 
   <p class="lead">
       Watch the same signal change shape as it passes through the pipeline -
-      from raw and noisy, to filtered, to a final risk reading.
+      from raw and noisy, to filtered, to an illustrative result.
   </p>
 
   <div class="steps" id="steps"></div>
@@ -644,7 +654,7 @@
       <div class="badge-row" id="badgeRow">
 
           <div class="risk-badge" id="riskBadge">
-              Normal
+              Exploratory
           </div>
 
           <div style="font-size:13px;color:var(--sub);">
@@ -844,7 +854,7 @@ What is complete, what is in progress, and what comes next in the Nurolab projec
               </p>
             </div>
             <div class="get-involved-actions">
-              <a href="waking-up.html" class="btn-light">Apply</a>
+              <a href="https://jaltediyefoundation.org/volunteer.html" class="btn-light">Apply</a>
               <a
                 href="https://github.com/Jalte-Diye-Foundation/NuroLab"
                 target="_blank"
@@ -880,8 +890,8 @@ What is complete, what is in progress, and what comes next in the Nurolab projec
     <div class="video-modal" id="videoModal">
       <div class="video-container">
         <div class="close-video" id="closeVideoBtn">&times;</div>
-        <video id="demoVideo" controls>
-          <source src="assets/mobile-app/app-demo.mp4" type="video/mp4" />
+        <video id="demoVideo" controls playsinline preload="metadata" poster="assets/mobile-app/nurolab-web-mobile.png">
+          <source src="assets/mobile-app/nurolab-beta-tutorial.mp4" type="video/mp4" />
         </video>
       </div>
     </div>
